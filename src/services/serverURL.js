@@ -1,0 +1,1 @@
+export const serverURL = "https://resort-booking-webapp-backend-2.onrender.com"
